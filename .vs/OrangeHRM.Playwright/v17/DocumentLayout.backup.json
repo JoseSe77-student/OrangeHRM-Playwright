@@ -1,0 +1,207 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\juego\\source\\repos\\OrangeHRM.Playwright\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3F1F5990-8EDE-498A-9F49-0257CE0B4C42}|OrangeHRM.Playwright.Tests\\OrangeHRM.Playwright.Tests.csproj|c:\\users\\juego\\source\\repos\\orangehrm.playwright\\orangehrm.playwright.tests\\tests\\logintests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F1F5990-8EDE-498A-9F49-0257CE0B4C42}|OrangeHRM.Playwright.Tests\\OrangeHRM.Playwright.Tests.csproj|solutionrelative:orangehrm.playwright.tests\\tests\\logintests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F1F5990-8EDE-498A-9F49-0257CE0B4C42}|OrangeHRM.Playwright.Tests\\OrangeHRM.Playwright.Tests.csproj|c:\\users\\juego\\source\\repos\\orangehrm.playwright\\orangehrm.playwright.tests\\tests\\adminuserstests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F1F5990-8EDE-498A-9F49-0257CE0B4C42}|OrangeHRM.Playwright.Tests\\OrangeHRM.Playwright.Tests.csproj|solutionrelative:orangehrm.playwright.tests\\tests\\adminuserstests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F1F5990-8EDE-498A-9F49-0257CE0B4C42}|OrangeHRM.Playwright.Tests\\OrangeHRM.Playwright.Tests.csproj|c:\\users\\juego\\source\\repos\\orangehrm.playwright\\orangehrm.playwright.tests\\utils\\testextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F1F5990-8EDE-498A-9F49-0257CE0B4C42}|OrangeHRM.Playwright.Tests\\OrangeHRM.Playwright.Tests.csproj|solutionrelative:orangehrm.playwright.tests\\utils\\testextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F1F5990-8EDE-498A-9F49-0257CE0B4C42}|OrangeHRM.Playwright.Tests\\OrangeHRM.Playwright.Tests.csproj|c:\\users\\juego\\source\\repos\\orangehrm.playwright\\orangehrm.playwright.tests\\pages\\loginpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F1F5990-8EDE-498A-9F49-0257CE0B4C42}|OrangeHRM.Playwright.Tests\\OrangeHRM.Playwright.Tests.csproj|solutionrelative:orangehrm.playwright.tests\\pages\\loginpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F1F5990-8EDE-498A-9F49-0257CE0B4C42}|OrangeHRM.Playwright.Tests\\OrangeHRM.Playwright.Tests.csproj|c:\\users\\juego\\source\\repos\\orangehrm.playwright\\orangehrm.playwright.tests\\pages\\adminuserspage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F1F5990-8EDE-498A-9F49-0257CE0B4C42}|OrangeHRM.Playwright.Tests\\OrangeHRM.Playwright.Tests.csproj|solutionrelative:orangehrm.playwright.tests\\pages\\adminuserspage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F1F5990-8EDE-498A-9F49-0257CE0B4C42}|OrangeHRM.Playwright.Tests\\OrangeHRM.Playwright.Tests.csproj|c:\\users\\juego\\source\\repos\\orangehrm.playwright\\orangehrm.playwright.tests\\fixtures\\playwrightfixture.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F1F5990-8EDE-498A-9F49-0257CE0B4C42}|OrangeHRM.Playwright.Tests\\OrangeHRM.Playwright.Tests.csproj|solutionrelative:orangehrm.playwright.tests\\fixtures\\playwrightfixture.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F1F5990-8EDE-498A-9F49-0257CE0B4C42}|OrangeHRM.Playwright.Tests\\OrangeHRM.Playwright.Tests.csproj|c:\\users\\juego\\source\\repos\\orangehrm.playwright\\orangehrm.playwright.tests\\config\\testsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3F1F5990-8EDE-498A-9F49-0257CE0B4C42}|OrangeHRM.Playwright.Tests\\OrangeHRM.Playwright.Tests.csproj|solutionrelative:orangehrm.playwright.tests\\config\\testsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F1F5990-8EDE-498A-9F49-0257CE0B4C42}|OrangeHRM.Playwright.Tests\\OrangeHRM.Playwright.Tests.csproj|c:\\users\\juego\\source\\repos\\orangehrm.playwright\\orangehrm.playwright.tests\\pages\\dashboardpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F1F5990-8EDE-498A-9F49-0257CE0B4C42}|OrangeHRM.Playwright.Tests\\OrangeHRM.Playwright.Tests.csproj|solutionrelative:orangehrm.playwright.tests\\pages\\dashboardpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F1F5990-8EDE-498A-9F49-0257CE0B4C42}|OrangeHRM.Playwright.Tests\\OrangeHRM.Playwright.Tests.csproj|c:\\users\\juego\\source\\repos\\orangehrm.playwright\\orangehrm.playwright.tests\\pages\\basepage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F1F5990-8EDE-498A-9F49-0257CE0B4C42}|OrangeHRM.Playwright.Tests\\OrangeHRM.Playwright.Tests.csproj|solutionrelative:orangehrm.playwright.tests\\pages\\basepage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F1F5990-8EDE-498A-9F49-0257CE0B4C42}|OrangeHRM.Playwright.Tests\\OrangeHRM.Playwright.Tests.csproj|c:\\users\\juego\\source\\repos\\orangehrm.playwright\\orangehrm.playwright.tests\\orangehrm.playwright.tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{3F1F5990-8EDE-498A-9F49-0257CE0B4C42}|OrangeHRM.Playwright.Tests\\OrangeHRM.Playwright.Tests.csproj|solutionrelative:orangehrm.playwright.tests\\orangehrm.playwright.tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F1F5990-8EDE-498A-9F49-0257CE0B4C42}|OrangeHRM.Playwright.Tests\\OrangeHRM.Playwright.Tests.csproj|c:\\users\\juego\\source\\repos\\orangehrm.playwright\\orangehrm.playwright.tests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F1F5990-8EDE-498A-9F49-0257CE0B4C42}|OrangeHRM.Playwright.Tests\\OrangeHRM.Playwright.Tests.csproj|solutionrelative:orangehrm.playwright.tests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DashboardPage.cs",
+              "DocumentMoniker": "C:\\Users\\juego\\source\\repos\\OrangeHRM.Playwright\\OrangeHRM.Playwright.Tests\\Pages\\DashboardPage.cs",
+              "RelativeDocumentMoniker": "OrangeHRM.Playwright.Tests\\Pages\\DashboardPage.cs",
+              "ToolTip": "C:\\Users\\juego\\source\\repos\\OrangeHRM.Playwright\\OrangeHRM.Playwright.Tests\\Pages\\DashboardPage.cs",
+              "RelativeToolTip": "OrangeHRM.Playwright.Tests\\Pages\\DashboardPage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T06:37:29.201Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AdminUsersPage.cs",
+              "DocumentMoniker": "C:\\Users\\juego\\source\\repos\\OrangeHRM.Playwright\\OrangeHRM.Playwright.Tests\\Pages\\AdminUsersPage.cs",
+              "RelativeDocumentMoniker": "OrangeHRM.Playwright.Tests\\Pages\\AdminUsersPage.cs",
+              "ToolTip": "C:\\Users\\juego\\source\\repos\\OrangeHRM.Playwright\\OrangeHRM.Playwright.Tests\\Pages\\AdminUsersPage.cs",
+              "RelativeToolTip": "OrangeHRM.Playwright.Tests\\Pages\\AdminUsersPage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T06:37:57.928Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LoginTests.cs",
+              "DocumentMoniker": "C:\\Users\\juego\\source\\repos\\OrangeHRM.Playwright\\OrangeHRM.Playwright.Tests\\Tests\\LoginTests.cs",
+              "RelativeDocumentMoniker": "OrangeHRM.Playwright.Tests\\Tests\\LoginTests.cs",
+              "ToolTip": "C:\\Users\\juego\\source\\repos\\OrangeHRM.Playwright\\OrangeHRM.Playwright.Tests\\Tests\\LoginTests.cs",
+              "RelativeToolTip": "OrangeHRM.Playwright.Tests\\Tests\\LoginTests.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAxwEQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T06:38:28.193Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TestExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\juego\\source\\repos\\OrangeHRM.Playwright\\OrangeHRM.Playwright.Tests\\Utils\\TestExtensions.cs",
+              "RelativeDocumentMoniker": "OrangeHRM.Playwright.Tests\\Utils\\TestExtensions.cs",
+              "ToolTip": "C:\\Users\\juego\\source\\repos\\OrangeHRM.Playwright\\OrangeHRM.Playwright.Tests\\Utils\\TestExtensions.cs",
+              "RelativeToolTip": "OrangeHRM.Playwright.Tests\\Utils\\TestExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T06:39:11.172Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AdminUsersTests.cs",
+              "DocumentMoniker": "C:\\Users\\juego\\source\\repos\\OrangeHRM.Playwright\\OrangeHRM.Playwright.Tests\\Tests\\AdminUsersTests.cs",
+              "RelativeDocumentMoniker": "OrangeHRM.Playwright.Tests\\Tests\\AdminUsersTests.cs",
+              "ToolTip": "C:\\Users\\juego\\source\\repos\\OrangeHRM.Playwright\\OrangeHRM.Playwright.Tests\\Tests\\AdminUsersTests.cs",
+              "RelativeToolTip": "OrangeHRM.Playwright.Tests\\Tests\\AdminUsersTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T06:38:42.097Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TestSettings.json",
+              "DocumentMoniker": "C:\\Users\\juego\\source\\repos\\OrangeHRM.Playwright\\OrangeHRM.Playwright.Tests\\Config\\TestSettings.json",
+              "RelativeDocumentMoniker": "OrangeHRM.Playwright.Tests\\Config\\TestSettings.json",
+              "ToolTip": "C:\\Users\\juego\\source\\repos\\OrangeHRM.Playwright\\OrangeHRM.Playwright.Tests\\Config\\TestSettings.json",
+              "RelativeToolTip": "OrangeHRM.Playwright.Tests\\Config\\TestSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-23T06:36:04.397Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LoginPage.cs",
+              "DocumentMoniker": "C:\\Users\\juego\\source\\repos\\OrangeHRM.Playwright\\OrangeHRM.Playwright.Tests\\Pages\\LoginPage.cs",
+              "RelativeDocumentMoniker": "OrangeHRM.Playwright.Tests\\Pages\\LoginPage.cs",
+              "ToolTip": "C:\\Users\\juego\\source\\repos\\OrangeHRM.Playwright\\OrangeHRM.Playwright.Tests\\Pages\\LoginPage.cs",
+              "RelativeToolTip": "OrangeHRM.Playwright.Tests\\Pages\\LoginPage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T06:37:08.973Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PlaywrightFixture.cs",
+              "DocumentMoniker": "C:\\Users\\juego\\source\\repos\\OrangeHRM.Playwright\\OrangeHRM.Playwright.Tests\\Fixtures\\PlaywrightFixture.cs",
+              "RelativeDocumentMoniker": "OrangeHRM.Playwright.Tests\\Fixtures\\PlaywrightFixture.cs",
+              "ToolTip": "C:\\Users\\juego\\source\\repos\\OrangeHRM.Playwright\\OrangeHRM.Playwright.Tests\\Fixtures\\PlaywrightFixture.cs",
+              "RelativeToolTip": "OrangeHRM.Playwright.Tests\\Fixtures\\PlaywrightFixture.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAmwDEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T06:36:38.908Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "BasePage.cs",
+              "DocumentMoniker": "C:\\Users\\juego\\source\\repos\\OrangeHRM.Playwright\\OrangeHRM.Playwright.Tests\\Pages\\BasePage.cs",
+              "RelativeDocumentMoniker": "OrangeHRM.Playwright.Tests\\Pages\\BasePage.cs",
+              "ToolTip": "C:\\Users\\juego\\source\\repos\\OrangeHRM.Playwright\\OrangeHRM.Playwright.Tests\\Pages\\BasePage.cs",
+              "RelativeToolTip": "OrangeHRM.Playwright.Tests\\Pages\\BasePage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T06:36:59.666Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "OrangeHRM.Playwright.Tests",
+              "DocumentMoniker": "C:\\Users\\juego\\source\\repos\\OrangeHRM.Playwright\\OrangeHRM.Playwright.Tests\\OrangeHRM.Playwright.Tests.csproj",
+              "RelativeDocumentMoniker": "OrangeHRM.Playwright.Tests\\OrangeHRM.Playwright.Tests.csproj",
+              "ToolTip": "C:\\Users\\juego\\source\\repos\\OrangeHRM.Playwright\\OrangeHRM.Playwright.Tests\\OrangeHRM.Playwright.Tests.csproj",
+              "RelativeToolTip": "OrangeHRM.Playwright.Tests\\OrangeHRM.Playwright.Tests.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-23T06:36:09.182Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "C:\\Users\\juego\\source\\repos\\OrangeHRM.Playwright\\OrangeHRM.Playwright.Tests\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "OrangeHRM.Playwright.Tests\\UnitTest1.cs",
+              "ToolTip": "C:\\Users\\juego\\source\\repos\\OrangeHRM.Playwright\\OrangeHRM.Playwright.Tests\\UnitTest1.cs",
+              "RelativeToolTip": "OrangeHRM.Playwright.Tests\\UnitTest1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T06:23:39.75Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

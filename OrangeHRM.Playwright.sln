@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36327.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OrangeHRM.Playwright.Tests", "OrangeHRM.Playwright.Tests\OrangeHRM.Playwright.Tests.csproj", "{3F1F5990-8EDE-498A-9F49-0257CE0B4C42}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3F1F5990-8EDE-498A-9F49-0257CE0B4C42}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3F1F5990-8EDE-498A-9F49-0257CE0B4C42}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3F1F5990-8EDE-498A-9F49-0257CE0B4C42}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3F1F5990-8EDE-498A-9F49-0257CE0B4C42}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5937F376-D7EF-4DEA-929D-DA10C40AADE2}
+	EndGlobalSection
+EndGlobal
